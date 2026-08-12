@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Generated at runtime — never commit these
+vault.txt
+learning_journal.txt
+crypto_prices.csv
